@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="welcome-text">
+                <p>Welcome back,</p>
+                <h2>Rajo Alfonso</h2>
+            </div>
+            <img src="profile.jpg" alt="User Photo" class="user-photo" />
+            <button class="logout-icon" id="logoutButton">
+                <img src="logout.png" alt="Logout Icon" />
+            </button>
+        </header>
+
+        <!-- NAVIGATION -->
+        <nav class="nav-tabs">
+            <ul>
+                <li class="tab active" data-tab="home">Home</li>
+                <li class="tab" data-tab="advisory">Protocol</li>
+                <li class="tab" data-tab="map">Map</li>
+                <li class="tab" data-tab="tips">Tips</li>
+            </ul>
+            <div class="tab-indicator"></div>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main>
+            <!-- HOME -->
+            <section id="home" class="tab-content active">
+                <div class="emergency-section">
+                    <button class="emergency-button" id="emergencyButton">
+                        <img src="emergency.png" alt="Emergency Icon" />
+                    </button>
+                    <p class="emergency-text">Tap in case of emergency</p>
+                    <button class="drill-button">Emergency Drill</button>
+                </div>
+
+                <div class="latest-advisories">
+                    <h3>LATEST ADVISORIES</h3>
+
+                    <div class="advisory-item" data-full="Heavy rainfall and potential flooding expected from tropical depression Carina. Residents are advised to stay alert and prepare for possible evacuation. Avoid coastal areas due to strong winds.">
+                        <img src="alert-icon.png" alt="Alert" />
+                        <div>
+                            <h4>Typhoon Update</h4>
+                            <p>Heavy rains expected in southern regions...</p>
+                        </div>
+                    </div>
+
+                    <div class="advisory-item" data-full="The weather bureau issued a heat advisory for central provinces. Temperatures are expected to reach 40°C. Stay hydrated, avoid outdoor activities during peak hours, and check on elderly family members.">
+                        <img src="alert-icon.png" alt="Alert" />
+                        <div>
+                            <h4>Heat Advisory</h4>
+                            <p>High temperatures this week...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ADVISORY -->
+            <section id="advisory" class="tab-content">
+                <h3 class="advisory-title">Protocols as of Now</h3>
+
+                <h4 class="protocol-warning">WARNING</h4>
+                <a href="#learnmore" class="learn-more-btn">Learn More</a>
+
+
+                <div class="status-box">
+
+                    <div class="metric-row">
+                        <span class="label">Precipitation</span>
+                        <div class="metric-bar">
+                            <div class="metric-bar-fill" style="width: 25%;"></div>
+                        </div>
+                        <span class="value">15 mm/h</span>
+                    </div>
+
+                    <div class="metric-row">
+                        <span class="label">Wind Speed</span>
+                        <div class="metric-bar">
+                            <div class="metric-bar-fill" style="width: 35%;"></div>
+                        </div>
+                        <span class="value">90 km/h</span>
+                    </div>
+
+                    <div class="metric-row">
+                        <span class="label">Water Level</span>
+                        <div class="metric-bar">
+                            <div class="metric-bar-fill" style="width: 45%;"></div>
+                        </div>
+                        <span class="value">152 mm</span>
+                    </div>
+
+                    <hr class="separator">
+
+                    <h4 class="view-protocols">View Protocols</h4>
+
+                    <div class="legend-item">
+                        <div class="legend-icon yellow"></div>
+                        <div class="legend-text">
+                            <h4>Moderate Advisory</h4>
+                            <p>Minor inconvenience or potential hazard. Be Aware & Plan Ahead.</p>
+                        </div>
+                    </div>
+
+                    <div class="legend-item">
+                        <div class="legend-icon orange"></div>
+                        <div class="legend-text">
+                            <h4>Watch</h4>
+                            <p>Conditions are favorable for severe weather to develop. Be Prepared & Monitor Closely. Threat is possible, typically 6–18 hours away.</p>
+                        </div>
+                    </div>
+
+                    <div class="legend-item">
+                        <div class="legend-icon red"></div>
+                        <div class="legend-text">
+                            <h4>Warning</h4>
+                            <p>A serious threat to life and property is occurring or will occur soon. Take Immediate Action & Seek Shelter.</p>
+                        </div>
+                    </div>
+
+                    <div class="legend-item">
+                        <div class="legend-icon purple"></div>
+                        <div class="legend-text">
+                            <h4>Evacuation Order</h4>
+                            <p>Immediate threat to life. Leave now! Follow directives from local authorities.</p>
+                        </div>
+                    </div>
+            </section>
+            <section id="learnmore" class="tab-content" style="padding:18px 14px;">
+
+                <div style="max-width:360px; margin: 0 auto 16px; text-align:center;">
+
+                    <!-- Warning badge -->
+                    <div style="border-radius:14px; padding:10px 12px; border: 2px solid #9fd6e8;
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    box-shadow: 0 4px 12px rgba(10,90,110,0.06);
+    background: linear-gradient(180deg,#fff,#f1fbff);">
+
+                        <div style="display:flex; gap:6px;">
+                            <span style="width:12px; height:12px; background:#e74c3c; border-radius:50%;"></span>
+                            <span style="width:12px; height:12px; background:#e74c3c; border-radius:50%;"></span>
+                            <span style="width:12px; height:12px; background:#e74c3c; border-radius:50%;"></span>
+                        </div>
+
+                        <div style="font-weight:700; color:#d62828; font-size:1.05rem;">WARNING</div>
+
+                        <div style="display:flex; gap:6px;">
+                            <span style="width:12px; height:12px; background:#e74c3c; border-radius:50%;"></span>
+                            <span style="width:12px; height:12px; background:#e74c3c; border-radius:50%;"></span>
+                            <span style="width:12px; height:12px; background:#e74c3c; border-radius:50%;"></span>
+                        </div>
+
+                    </div>
+
+                    <p class="muted" style="margin-top:10px; font-size:0.9rem;">
+                        A serious threat to life and property is occurring or will occur soon. Take Immediate Action & Seek Shelter.
+                    </p>
+                </div>
+
+
+
+                <!-- Immediate Response -->
+                <div class="learnmore-panel">
+                    <button class="lm-collapsible">Immediate Response <span class="lm-arrow">▾</span></button>
+                    <div class="lm-content">
+                        <ol>
+                            <li><b>Move to Shelter:</b> Stay away from windows and go to lowest interior floor.</li>
+                            <li><b>Cover Up:</b> Protect your head with cushions or blankets.</li>
+                            <li><b>Wait:</b> Stay until warning expires.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Outdoor Protocols -->
+                <div class="learnmore-panel">
+                    <button class="lm-collapsible">Outdoor Protocols <span class="lm-arrow">▾</span></button>
+                    <div class="lm-content">
+                        <ol>
+                            <li><b>Do Not Travel:</b> Seek shelter immediately in sturdy structures.</li>
+                            <li><b>Avoid Water:</b> Never walk or drive through floodwater.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Metrics -->
+                <div class="status-box" style="margin-top:18px;">
+                    <div class="metric-row">
+                        <span class="label">Precipitation</span>
+                        <div class="metric-bar">
+                            <div class="metric-bar-fill" data-width="25"></div>
+                        </div>
+                        <span class="value">15 mm/h</span>
+                    </div>
+
+                    <div class="metric-row">
+                        <span class="label">Wind Speed</span>
+                        <div class="metric-bar">
+                            <div class="metric-bar-fill" data-width="35"></div>
+                        </div>
+                        <span class="value">90 km/h</span>
+                    </div>
+
+                    <div class="metric-row">
+                        <span class="label">Water Level</span>
+                        <div class="metric-bar">
+                            <div class="metric-bar-fill" data-width="45"></div>
+                        </div>
+                        <span class="value">152 mm</span>
+                    </div>
+                </div>
+
+                <div class="back-chevron-container">
+                    <div id="lmBackBtn" class="back-chevron bounce-chev">
+                        <svg class="chevron-svg" width="26" height="26" viewBox="0 0 24 24">
+                            <defs>
+                                <linearGradient id="chevGradThin" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#2e9095" />
+                                    <stop offset="100%" stop-color="#8fd2df" />
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Thin iOS-style chevron -->
+                            <path d="M7 10l5 5 5-5" stroke="url(#chevGradThin)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+
+
+            </section>
+
+
+            <!-- MAP -->
+            <section id="map" class="tab-content">
+                <img src="agap.png" />
+                <h3>Coming Soon!</h3>
+            </section>
+
+            <!-- TIPS -->
+            <section id="tips" class="tab-content">
+                <h3 class="tips-header">Articles on Disaster Preparedness</h3>
+
+                <!-- ARTICLE CARD 1 -->
+                <div class="tip-card slide-up">
+                    <img src="article1.jpg" class="tip-img" alt="Article">
+                    <h4 class="tip-title">Tropical Cyclone Alert: How Filipinos Can Stay Prepared</h4>
+                    <p class="tip-desc">
+                        The Philippines experiences dozens of tropical cyclones every year,
+                        each bringing risks of heavy rain, flooding, and power interruptions...
+                    </p>
+                    <a href="https://www.ecoflow.com/ph/blog/tropical-cyclone-alert" target="_blank" class="tip-link">View Article</a>
+                </div>
+
+                <!-- ARTICLE CARD 2 -->
+                <div class="tip-card slide-up">
+                    <img src="article2.jpg" class="tip-img" alt="Article">
+                    <h4 class="tip-title">How to Handle Disasters During Heavy Rains</h4>
+                    <p class="tip-desc">
+                        Knowing the right steps to take before, during, and after
+                        intense rains helps minimize risks and protect lives...
+                    </p>
+                    <a href="https://acs.dypvp.edu.in/blogs/how-to-handle-disasters-during-heavy-rains-essential-tips-for-staying-safe" target="_blank" class="tip-link">View Article</a>
+                </div>
+
+                <!-- ARTICLE CARD 3 -->
+                <div class="tip-card slide-up">
+                    <img src="article3.jpg" class="tip-img" alt="Article">
+                    <h4 class="tip-title">Safety Tips: Before, During and After a Flood</h4>
+                    <p class="tip-desc">
+                        From early warnings to recovery, discover practical tips to protect yourself,
+                        your family, and your community...
+                    </p>
+                    <a href="https://pinellas.gov/safety-tips-before-during-and-after-a-flood/?utm_source=perplexity" target="_blank" class="tip-link">View Article</a>
+                </div>
+
+            </section>
+
+            <!-- NOTIFICATION -->
+            <div id="notification" class="notification">🚨 Emergency Activated!</div>
+
+            <!-- ADVISORY POPUP MODAL -->
+            <div id="advisoryModal" class="modal">
+                <div class="modal-content">
+                    <span class="close-btn">&times;</span>
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalBody"></p>
+                </div>
+            </div>
+
+
+            <script>
+                // Tabs
+                const tabs = document.querySelectorAll(".tab");
+                const contents = document.querySelectorAll(".tab-content");
+                const indicator = document.querySelector(".tab-indicator");
+
+                tabs.forEach((tab, i) => {
+                    tab.addEventListener("click", () => {
+                        document.querySelector(".tab.active").classList.remove("active");
+                        tab.classList.add("active");
+                        document
+                            .querySelector(".tab-content.active")
+                            .classList.remove("active");
+                        document.getElementById(tab.dataset.tab).classList.add("active");
+                        indicator.style.left = `${i * 25}%`;
+                    });
+                });
+
+                // Emergency Button
+                const emergencyButton = document.getElementById("emergencyButton");
+                const notification = document.getElementById("notification");
+                emergencyButton.addEventListener("click", () => {
+                    notification.classList.add("show");
+                    setTimeout(() => notification.classList.remove("show"), 2000);
+                });
+
+                // Logout
+                document.getElementById("logoutButton").addEventListener("click", () => {
+                    window.location.href = "index.html";
+                });
+                // Slide-up reveal on scroll
+                const tipCards = document.querySelectorAll('.tip-card');
+
+                function revealTips() {
+                    tipCards.forEach(card => {
+                        const rect = card.getBoundingClientRect();
+                        if (rect.top < window.innerHeight - 50) {
+                            card.classList.add('visible');
+                        }
+                    });
+                }
+
+                window.addEventListener('scroll', revealTips);
+                window.addEventListener('load', revealTips);
+
+                // Advisory Popup Logic (Fixed)
+                const advisoryItems = document.querySelectorAll(".advisory-item");
+                const modal = document.getElementById("advisoryModal");
+                const modalTitle = document.getElementById("modalTitle");
+                const modalBody = document.getElementById("modalBody");
+                const closeBtn = document.querySelector(".close-btn");
+
+                advisoryItems.forEach((item) => {
+                    item.addEventListener("click", (e) => {
+                        e.stopPropagation();
+                        modalTitle.textContent = item.querySelector("h4").textContent;
+                        modalBody.textContent = item.dataset.full;
+                        modal.classList.add("show");
+                    });
+                });
+
+                closeBtn.addEventListener("click", (e) => {
+                    e.stopPropagation();
+                    modal.classList.remove("show");
+                });
+
+                modal.addEventListener("click", (e) => {
+                    if (e.target === modal) modal.classList.remove("show");
+                });
+                // === Learn More integration (single-file) ===
+                (function() {
+                    // helpers
+                    function showSectionId(id) {
+                        // hide all tab-content
+                        document.querySelectorAll('.tab-content').forEach(n => n.classList.remove('active'));
+                        // show requested
+                        const sec = document.getElementById(id);
+                        if (!sec) return;
+                        sec.classList.add('active');
+                        // indicator: keep it where Protocol tab is (do not move)
+                    }
+
+                    document.querySelectorAll('.learn-more-btn, a[href*="learnmore.html"]').forEach(a => {
+                        a.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            // show learnmore and ensure it is visible
+                            showSectionId('learnmore');
+                            // animate metric bars inside learnmore
+                            setTimeout(() => {
+                                document.querySelectorAll('#learnmore .metric-bar-fill').forEach(f => {
+                                    f.style.width = (f.dataset.width || f.style.width.replace('%', '')) + '%';
+                                });
+                            }, 80);
+                            // scroll top of learnmore
+                            window.scrollTo({
+                                top: 0,
+                                behavior: 'smooth'
+                            });
+                        });
+                    });
+
+                    // Back to Protocol button
+                    const lmBack = document.getElementById('lmBackBtn');
+                    if (lmBack) lmBack.addEventListener('click', function() {
+                        // return to 'advisory'
+                        showSectionId('advisory');
+                        //  scroll top
+                        window.scrollTo({
+                            top: 0,
+                            behavior: 'smooth'
+                        });
+                    });
+
+                    // collapsible logic for learnmore 
+                    document.querySelectorAll('.lm-collapsible').forEach(btn => {
+                        const content = btn.nextElementSibling;
+                        // ensure closed initially
+                        content.style.maxHeight = '0px';
+                        btn.addEventListener('click', () => {
+                            const isOpen = btn.classList.contains('open');
+                            if (!isOpen) {
+                                // open this
+                                btn.classList.add('open');
+                                content.classList.add('open');
+                                content.style.maxHeight = content.scrollHeight + 24 + 'px';
+                            } else {
+                                // close
+                                btn.classList.remove('open');
+                                content.classList.remove('open');
+                                content.style.maxHeight = '0px';
+                            }
+                        });
+                    });
+
+
+                    function animateMetricsIn(element) {
+                        element.querySelectorAll('.metric-bar-fill').forEach(fill => {
+                            const val = fill.dataset.width || 0;
+                            fill.style.width = '0%';
+                            setTimeout(() => fill.style.width = val + '%', 80);
+                        });
+                    }
+
+                    const observer = new MutationObserver(muts => {
+                        muts.forEach(m => {
+                            if (m.attributeName === 'class' && m.target.id === 'learnmore') {
+                                if (m.target.classList.contains('active')) animateMetricsIn(m.target);
+                            }
+                        });
+                    });
+                    const lm = document.getElementById('learnmore');
+                    if (lm) observer.observe(lm, {
+                        attributes: true
+                    });
+
+                })();
+            </script>
+</body>
+
+</html>
